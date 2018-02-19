@@ -1,0 +1,6 @@
+# Welcome to the Swift OpenGL Tutorials wiki!
+These tutorials are written in Swift and OpenGL using the Xcode integrated development environment (IDE) available on MacOS.  While Swift and OpenGL are available for programming off of the Mac platform, Xcode is available only on MacOS.  There will be portions of the tutorials that are dedicated to setup code in Xcode, but the OpenGL content is applicable to all platforms.
+## Motivation
+Graphics programming can be really tough to learn.  There are a lot of books on the topic, but having personally read a few of them myself, I often still had great difficulty getting the sample code to run on my Mac.  Online tutorials are better in this regard, but platform specific code still requires translation to Swift which another hole for bugs to make their way into.  With Swift, we also have Protocol Oriented Programming which provides a modern set of tools for abstraction.
+
+The learning curve for OpenGL can be steam, but through these tutorials, I hope to help you overcome that threshold.  Should there be any topic that's needs correction, updating, or improvement, I encourage you to open up an issue that these matters may be addressed.  Thank you for helping me make these tutorials better!
